@@ -476,7 +476,7 @@
         <h1 tabindex="-1">Olá, Mãe!</h1>
         <p class="intro">Fiz tudo pensando em você.</p>
         <button class="button" type="button" data-next="surprise" disabled>
-          <span data-start-label>Disponível em 24/12 às 12h</span>
+          <span data-start-label>Disponível em 22/12 às 2h</span>
           <span aria-hidden="true">♡</span>
         </button>
         <p
@@ -485,7 +485,7 @@
           role="status"
           aria-live="polite"
         >
-          A surpresa será liberada em 24 de dezembro de 2026, às 12h (horário de
+          A surpresa será liberada em 22 de dezembro de 2026, às 2h (horário de
           Brasília).
         </p>
         <p class="footer-heart" aria-hidden="true">
@@ -553,7 +553,7 @@
         second: "2-digit",
         hourCycle: "h23",
       });
-      const releaseAt = "20261224120000";
+      const releaseAt = "20261222020000";
       const screens = Array.from(document.querySelectorAll("[data-screen]"));
       const startButton = document.querySelector('[data-next="surprise"]');
       const startLabel = startButton.querySelector("[data-start-label]");
@@ -585,6 +585,8 @@
         screens.forEach((screen) => {
           screen.hidden = screen.dataset.screen !== name;
         });
+
+        
         const activeScreen = screens.find(
           (screen) => screen.dataset.screen === name,
         );
